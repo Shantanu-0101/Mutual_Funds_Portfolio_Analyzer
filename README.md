@@ -216,6 +216,8 @@ The app only reads what `src.parsing` and `src.index` built.
 | `python -m src.eval gold` | Every gold answer → `results/gold_answers.md` |
 | `python -m src.eval manual-check` | A sample of questions to check by hand → `results/manual_check.md` |
 | `python -m src.eval rescore --reason "..."` | Re-score stored answers after a metric change (no LLM calls) |
+| `python -m src.retrieval demo --qid Q01` | One question through every retrieval method: the chunks each one picks, the sections the LLM would get, latency |
+| `python -m src.retrieval report` | Rebuild the retrieval verdict and reports from `results/retrieval/results.csv` (no LLM calls) |
 | `python -m src.llm models grok` | List the models a provider offers |
 | `pytest` | All tests. They run offline on synthetic files; the real-file smoke test is skipped if the Sep file is missing |
 
